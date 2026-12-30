@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "expense-tracker": {
+      "type": "stdio",
+      "command": "py",
+      "args": ["-3.11", "${workspaceFolder}/main.py"]
+    }
+  }
+}

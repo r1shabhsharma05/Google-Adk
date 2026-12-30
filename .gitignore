@@ -1,0 +1,27 @@
+# Secrets - never commit keys
+.env
+.env.*
+!.env.example
+.envrc
+*.key
+*.pem
+*.p12
+id_rsa*
+id_ed25519*
+credentials.json
+credentials*.json
+service-account*.json
+token.json
+secrets.*
+*.secret
+.adk/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases
+*.db

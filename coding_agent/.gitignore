@@ -1,0 +1,14 @@
+# Secrets - never commit keys
+.env
+.env.*
+!.env.example
+.envrc
+*.key
+*.pem
+credentials*.json
+service-account*.json
+token.json
+.adk/
+__pycache__/
+*.pyc
+.venv/
