@@ -26,7 +26,7 @@ def get_fee(tool_context: ToolContext) -> dict:
 
 
 root_agent = Agent(
-    model='gemini-3.5-flash',
+    model='gemini-3.5-flash-lite',
     name='state_agent',
     description='A helpful assistant for CampusX students.',
         instruction="""You are the CampusX assistant.
